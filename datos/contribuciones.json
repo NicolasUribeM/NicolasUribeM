@@ -1,7 +1,7 @@
 {
  "usuario": "NicolasUribeM",
- "actualizado": "2026-12-04",
- "total": 620,
+ "actualizado": "2026-12-05",
+ "total": 628,
  "dias": [
   {
    "fecha": "2025-11-30",
@@ -1481,6 +1481,10 @@
   },
   {
    "fecha": "2026-12-04",
+   "n": 8
+  },
+  {
+   "fecha": "2026-12-05",
    "n": 0
   }
  ]
